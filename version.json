@@ -9,9 +9,9 @@
    "notes": "HLK-LD2412 거리 센서를 지원합니다. 설정 탭에서 감지 거리·감도·무인 지연 시간을 센서에 저장하고, 시퀀스에서 인식/미인식 트리거를 쓸 수 있습니다."
   },
   "2": {
-   "ver": "2.0.6",
+   "ver": "2.0.7",
    "bin": "https://raw.githubusercontent.com/DIYversity-Official/Firmware-Releases-Basic/main/firmware-2.bin",
-   "notes": "오래 꺼 두었다가 켰을 때 라인 조명이 와이파이(공유기)에 연결되지 않거나, 몇 번 재시작한 뒤 1~2분 늦게 연결되던 문제를 고쳤습니다."
+   "notes": "그룹 Welcome 등 단회 연출이 다운라이트와 같은 시각에 시작, 라인 화면 미리보기가 실제 불빛을 따라감"
   },
   "3": {
    "ver": "3.0.10",
