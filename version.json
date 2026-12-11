@@ -9,9 +9,9 @@
    "notes": "HLK-LD2412 거리 센서를 지원합니다. 설정 탭에서 감지 거리·감도·무인 지연 시간을 센서에 저장하고, 시퀀스에서 인식/미인식 트리거를 쓸 수 있습니다."
   },
   "2": {
-   "ver": "2.0.7",
+   "ver": "2.0.8",
    "bin": "https://raw.githubusercontent.com/DIYversity-Official/Firmware-Releases-Basic/main/firmware-2.bin",
-   "notes": "그룹 Welcome 등 단회 연출이 다운라이트와 같은 시각에 시작, 라인 화면 미리보기가 실제 불빛을 따라감"
+   "notes": "백색만 화면에서 밝기·색온도·켜기를 만지면 흰색이 최대로 맞춰짐(흰색이 낮게 남아 밝기 100%여도 어둡던 문제)"
   },
   "3": {
    "ver": "3.0.11",
