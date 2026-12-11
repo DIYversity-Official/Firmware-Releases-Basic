@@ -14,9 +14,9 @@
    "notes": "그룹 Welcome 등 단회 연출이 다운라이트와 같은 시각에 시작, 라인 화면 미리보기가 실제 불빛을 따라감"
   },
   "3": {
-   "ver": "3.0.10",
+   "ver": "3.0.11",
    "bin": "https://raw.githubusercontent.com/DIYversity-Official/Firmware-Releases-Basic/main/firmware-3.bin",
-   "notes": "그룹 Welcome 등 단회 연출이 라인과 같은 시각에 시작, 화면 미리보기가 첫 색 검정일 때도 보이고 라인 화면도 실제 불빛을 따라감"
+   "notes": "흰색만 쓰는 화면에서 밝기·색온도·켜기를 만지면 흰색이 최대로 맞춰짐(흰색이 낮게 남아 밝기 100%여도 어둡던 문제)"
   }
  }
 }
