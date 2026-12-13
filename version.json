@@ -14,9 +14,9 @@
    "notes": "백색만 화면에서 밝기·색온도·켜기를 만지면 흰색이 최대로 맞춰짐(흰색이 낮게 남아 밝기 100%여도 어둡던 문제)"
   },
   "3": {
-   "ver": "3.0.11",
+   "ver": "3.0.12",
    "bin": "https://raw.githubusercontent.com/DIYversity-Official/Firmware-Releases-Basic/main/firmware-3.bin",
-   "notes": "흰색만 쓰는 화면에서 밝기·색온도·켜기를 만지면 흰색이 최대로 맞춰짐(흰색이 낮게 남아 밝기 100%여도 어둡던 문제)"
+   "notes": "DIY 타이머가 켜지지 않던 문제 수정. 타이머 시간을 1초~24시간 단계로 맞추고 그룹 전체가 함께 줄어듦"
   }
  }
 }
