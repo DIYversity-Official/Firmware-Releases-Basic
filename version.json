@@ -14,9 +14,9 @@
    "notes": "DIY 타이머가 켜지지 않던 문제 수정. 타이머 시간을 1초~24시간 단계로 맞추고 그룹 전체가 함께 줄어듦"
   },
   "3": {
-   "ver": "3.0.13",
+   "ver": "3.0.14",
    "bin": "https://raw.githubusercontent.com/DIYversity-Official/Firmware-Releases-Basic/main/firmware-3.bin",
-   "notes": "라인과 함께 설치: 전구 간격을 중심간 거리(5cm~5m)로 입력, 라인 종류(WS2805·WS2811·WS2812B)에 맞춰 연출 도착 시각을 맞춤"
+   "notes": "다운라이트: '전구 간격'과 '라인과 함께 설치'의 중심간 거리를 '점등 간격' 하나로 합침. 같이 켜지는 묶음의 중심 사이를 실제 거리(5cm~5m, 5cm 단위)로 넣고 화면에 '1.25 m · 25칸'처럼 표시. 기존 설정은 그대로 동작."
   }
  }
 }
