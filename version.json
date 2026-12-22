@@ -14,9 +14,9 @@
    "notes": "연결한 장치에서 스위치를 껐다 켜면 스위치 신호가 자동으로 나타남"
   },
   "3": {
-   "ver": "3.0.20",
+   "ver": "3.0.21",
    "bin": "https://raw.githubusercontent.com/DIYversity-Official/Firmware-Releases-Basic/main/firmware-3.bin",
-   "notes": "시퀀스 실행 조건을 알아보기 쉽게 정리(전원 온·스케줄·연결한 장치), 스위치와 센서 중 고른 장치 표시"
+   "notes": "연결한 장치에서 스위치를 껐다 켜면 스위치 신호가 자동으로 나타남"
   }
  }
 }
